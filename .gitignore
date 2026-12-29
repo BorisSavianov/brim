@@ -1,0 +1,13 @@
+.DS_Store
+build/
+build-device/
+.build/
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+Signing.xcconfig
+# written by xcodegen from project.yml
+App/Info.plist
+App/Brim.entitlements
+Widget/Info.plist
+Widget/BrimWidget.entitlements

@@ -1,0 +1,2 @@
+// Your signing team goes in Signing.xcconfig, which git ignores.
+#include? "Signing.xcconfig"
