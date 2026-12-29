@@ -38,3 +38,7 @@ cd BrimCore && swift test
 ```
 
 The design notes are in [DESIGN.md](DESIGN.md).
+
+## License
+
+[MIT](LICENSE)
